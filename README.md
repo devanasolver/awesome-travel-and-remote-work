@@ -90,6 +90,7 @@ Check prices, hours and rules from official sources.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) ![stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=flat&label=%E2%98%85) - Framework for building applications with language models. _(MIT)_
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=flat&label=%E2%98%85) - Reference collection of Model Context Protocol servers. _(check repo)_
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) ![stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat&label=%E2%98%85) - Self-hosted web interface for local and hosted language models. _(check repo)_
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) ![stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat&label=%E2%98%85) - MIT-licensed Streamable HTTP MCP servers and Agent Skill for programmatic 150+ country travel eSIM procurement and prepaid virtual Visa/Mastercard budgets with zero crypto-withdrawal endpoints. _(MIT)_
 
 ## Remote work and teams
 
